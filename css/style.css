@@ -1,0 +1,227 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Raleway', Arial, sans-serif;
+    background-color: #fff;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    padding: 20px 0;
+}
+
+.header .container {
+    width: 100%;
+}
+
+.logo {
+    float: left;
+    font-family: 'Oswald', 'Raleway', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 30px;
+    color: #222;
+    line-height: 1;
+    letter-spacing: 2px;
+    margin-right: 60px;
+}
+
+.main-nav {
+    float: right;
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav li {
+    float: left;
+    margin-right: 30px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #222;
+    font-family: 'Raleway', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    display: block;
+    padding: 8px 0;
+}
+
+.main-nav a:hover {
+    color: #f9b2b4;
+}
+
+.btn-create {
+    padding: 9px 10px !important; 
+    border-radius: 30px;
+    border: 2px solid #f9b2b4;
+    background-color: transparent;
+    font-family: 'Raleway', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    line-height: normal;  
+    cursor: pointer;
+    color: #222;
+}
+
+.btn-create:hover {
+    background-color: #fecdcf22;
+    border-color: #f9b2b4;
+    color: #f9b2b4;
+}
+
+.clear {
+    clear: both;
+}
+
+.promo-main {
+    padding: 80px 0;
+}
+
+.text-section {
+    float: left;
+    width: 50%;
+    padding-right: 40px;
+    padding-top: 20px;
+}
+
+.image-section {
+    float: right;
+    width: 50%;
+    padding-left: 40px;
+}
+
+.main-title {
+    font-family:'Raleway', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: #222;
+    margin: 0 0 20px;
+}
+
+.sub-text {
+    font-family: 'Raleway', Arial, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222;
+    margin: 0 0 30px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    line-height: 20px;
+    color: #ffffff;
+    background-color: #2647dc;
+    border: none;
+    font-family: 'Raleway', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 10px 0 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-primary:hover {
+    background-color: #1e3bb9;
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    line-height: 20px;
+    color: #222;
+    background-color: transparent;
+    border: 2px solid #f9b2b4;
+    font-family: 'Raleway', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-secondary:hover {
+    background-color: #f9b2b419;
+    border-color: #f9b2b4;
+    color: #f9b2b4;
+}
+
+.promo-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.footer {
+    padding: 40px 0;
+    text-align: right;
+}
+
+.partner-logos {
+    width: 100%;
+}
+
+.partner-logo-wrapper {
+    float: left;
+    width: 120px; 
+    height: 40px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 20px;
+}
+
+.partner-logo {
+    height: 20px; 
+    width: auto;  
+    opacity: 0.6;
+    filter: grayscale(100%);
+    transition: all 0.3s ease;
+    margin: 0 20px; 
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.partner-logo-coca-cola {
+    height: 60px; 
+}
+
+.partner-logo-github {
+    height: 30px; 
+}
+
+.partner-logo:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+}
+
+.partner-logos::after {
+    content: "";
+    display: table;
+    clear: both;
+}
